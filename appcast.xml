@@ -3,13 +3,13 @@
   <channel>
     <title>Xispa</title>
     <item>
-      <title>Xispa 0.4.0</title>
-      <pubDate>Thu, 26 Nov 2026 19:23:43 +0000</pubDate>
-      <sparkle:version>4</sparkle:version>
-      <sparkle:shortVersionString>0.4.0</sparkle:shortVersionString>
+      <title>Xispa 0.5.0</title>
+      <pubDate>Thu, 26 Nov 2026 23:46:32 +0000</pubDate>
+      <sparkle:version>5</sparkle:version>
+      <sparkle:shortVersionString>0.5.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[Cleaner island everywhere, Privacy tab, new setup steps, instant dictation that never drops your last words, island closes fast after typing.]]></description>
-      <enclosure url="https://github.com/AMZNGM/xispa-releases/releases/download/v0.4.0/Xispa-0.4.0.zip" type="application/octet-stream" sparkle:edSignature="wkJDd0l0Dni7gARXntC5OmIjEzvYmw9FHKXmSAzhtCmkEQYIpHy0xuPvTz5g5uE+vpRvA6HTNu1tyexLtfk0Dg==" length="19067622" />
+      <description><![CDATA[Prayer times in the menu bar with the adhan and a heads-up before each prayer. A Diary tab: talk, type or write by hand, and it keeps a book of your days. New Connections tab with every permission and app in one place, plus calling, Apple Notes, Reminders and your Shortcuts by voice. Clickable notifications, clearer notification cards, an island that scans like the app and follows light or dark mode. Lots of cleanup.]]></description>
+      <enclosure url="https://github.com/AMZNGM/xispa-releases/releases/download/v0.5.0/Xispa-0.5.0.zip" type="application/octet-stream" sparkle:edSignature="b2hfjV+WriXvdM+ZtzjXhF8aBQ3xbaoQklY3qULrV2Xzyo1ALjPtP39TWHr0TXieP4paIM+t8iL47qEJHGFiAg==" length="19401521" />
     </item>
   </channel>
 </rss>
