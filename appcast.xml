@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
+  <channel>
+    <title>Xispa</title>
+    <item>
+      <title>Xispa 0.2.0</title>
+      <pubDate>Thu, 26 Nov 2026 15:29:07 +0000</pubDate>
+      <sparkle:version>2</sparkle:version>
+      <sparkle:shortVersionString>0.2.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[Auto-updates, voice notes on the desktop, any app through its menus, battery guard, meeting heads-ups, and a voice that downloads itself.]]></description>
+      <enclosure url="https://github.com/AMZNGM/xispa-releases/releases/download/v0.2.0/Xispa-0.2.0.zip" type="application/octet-stream" sparkle:edSignature="MOvW1e2Q1hxZjo4Rp/AdZ1dSvuDtx1n5e30zGw0tBX3AcE/qA+WxGZge5de5pTWqZMaDVnZA+/iw8jRbi8vIBA==" length="18982233" />
+    </item>
+  </channel>
+</rss>
