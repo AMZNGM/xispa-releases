@@ -3,13 +3,13 @@
   <channel>
     <title>Xispa</title>
     <item>
-      <title>Xispa 0.3.0</title>
-      <pubDate>Thu, 26 Nov 2026 16:52:31 +0000</pubDate>
-      <sparkle:version>3</sparkle:version>
-      <sparkle:shortVersionString>0.3.0</sparkle:shortVersionString>
+      <title>Xispa 0.4.0</title>
+      <pubDate>Thu, 26 Nov 2026 19:23:43 +0000</pubDate>
+      <sparkle:version>4</sparkle:version>
+      <sparkle:shortVersionString>0.4.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[Dictation tab: hold a shortcut and talk, types at your cursor. Apple or open-source Whisper engines, fully offline. Offline mode for the basics. Put the island anywhere.]]></description>
-      <enclosure url="https://github.com/AMZNGM/xispa-releases/releases/download/v0.3.0/Xispa-0.3.0.zip" type="application/octet-stream" sparkle:edSignature="t1aemGG3VdT2+rsJMhHNkzMVaDgO7cI4XqIiw6VgeGMepOhdjM/Cu8NQZVkewb2GaB//VWRkx7vMUn4lMjfeBg==" length="19034268" />
+      <description><![CDATA[Cleaner island everywhere, Privacy tab, new setup steps, instant dictation that never drops your last words, island closes fast after typing.]]></description>
+      <enclosure url="https://github.com/AMZNGM/xispa-releases/releases/download/v0.4.0/Xispa-0.4.0.zip" type="application/octet-stream" sparkle:edSignature="wkJDd0l0Dni7gARXntC5OmIjEzvYmw9FHKXmSAzhtCmkEQYIpHy0xuPvTz5g5uE+vpRvA6HTNu1tyexLtfk0Dg==" length="19067622" />
     </item>
   </channel>
 </rss>
