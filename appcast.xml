@@ -9,7 +9,7 @@
       <sparkle:shortVersionString>1.5.1</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
       <description><![CDATA[The notifications capsule on the right now goes away with the Edge when you switch it off.]]></description>
-      <enclosure url="https://github.com/AMZNGM/xispa-releases/releases/download/v1.5.1/Xispa-1.5.1.zip" type="application/octet-stream" sparkle:edSignature="OEixXv58EdQockfhPxPucNfnznyfibjLEFsgTptOn7qbe+kyrxOz1kipMl6uzNek9qv0uiR+fBJ0w/10B/oaBg==" length="9213786" />
+      <enclosure url="https://github.com/AMZNGM/xispa-releases/releases/download/v1.5.1/Xispa-1.5.1.dmg" type="application/octet-stream" sparkle:edSignature="6Z+nvKnWABcxUBQrWMRa8YmMwUreHKNE+ZntruRV0wgJwhz6Kxejcvr7G9lBM6lrGlstYby/Qk1KQ2uRYFXODQ==" length="9170221" />
     </item>
   </channel>
 </rss>
