@@ -3,13 +3,13 @@
   <channel>
     <title>Xispa</title>
     <item>
-      <title>Xispa 1.5</title>
-      <pubDate>Sat, 19 Dec 2026 22:20:38 +0000</pubDate>
-      <sparkle:version>13</sparkle:version>
-      <sparkle:shortVersionString>1.5</sparkle:shortVersionString>
+      <title>Xispa 1.5.1</title>
+      <pubDate>Sun, 20 Dec 2026 00:47:44 +0000</pubDate>
+      <sparkle:version>14</sparkle:version>
+      <sparkle:shortVersionString>1.5.1</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[Simpler and lighter: every feature has its own page and switch, wallpapers come first, notifications are read in your Mac's own voice, and the assistant is gone.]]></description>
-      <enclosure url="https://github.com/AMZNGM/xispa-releases/releases/download/v1.5/Xispa-1.5.zip" type="application/octet-stream" sparkle:edSignature="S01iLPIhn4uTN9QUnV4Xdanf0glQcVeXIRv8PbSZRN3dWaFEsuX8EtXRFzfEhaLjexhg1XEc9zLe6XdAW114CA==" length="9213823" />
+      <description><![CDATA[The notifications capsule on the right now goes away with the Edge when you switch it off.]]></description>
+      <enclosure url="https://github.com/AMZNGM/xispa-releases/releases/download/v1.5.1/Xispa-1.5.1.zip" type="application/octet-stream" sparkle:edSignature="OEixXv58EdQockfhPxPucNfnznyfibjLEFsgTptOn7qbe+kyrxOz1kipMl6uzNek9qv0uiR+fBJ0w/10B/oaBg==" length="9213786" />
     </item>
   </channel>
 </rss>
