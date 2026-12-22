@@ -3,13 +3,13 @@
   <channel>
     <title>Xispa</title>
     <item>
-      <title>Xispa 1.5.1</title>
-      <pubDate>Sun, 20 Dec 2026 00:47:44 +0000</pubDate>
-      <sparkle:version>14</sparkle:version>
-      <sparkle:shortVersionString>1.5.1</sparkle:shortVersionString>
+      <title>Xispa 1.6</title>
+      <pubDate>Tue, 22 Dec 2026 21:47:04 +0000</pubDate>
+      <sparkle:version>15</sparkle:version>
+      <sparkle:shortVersionString>1.6</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[The notifications capsule on the right now goes away with the Edge when you switch it off.]]></description>
-      <enclosure url="https://github.com/AMZNGM/xispa-releases/releases/download/v1.5.1/Xispa-1.5.1.dmg" type="application/octet-stream" sparkle:edSignature="6Z+nvKnWABcxUBQrWMRa8YmMwUreHKNE+ZntruRV0wgJwhz6Kxejcvr7G9lBM6lrGlstYby/Qk1KQ2uRYFXODQ==" length="9170221" />
+      <description><![CDATA[Xispa 1.6<br><br>Everything you had stays as you left it.<br><br>New: trackpad corners and edges, keyboard sounds, meetings written down, volume in the corner, a tidy menu bar. Each waits for its switch.<br>Also new: a fuller Home on the island, a right-click menu for your colours, all of Xispa in Arabic, and a trackpad that answers your finger.<br>Moved: the colour picker is ⌥C, and permissions are on each feature's own page.<br>Gone: the notifications corner, closing apps by themselves, and the music stations. The radio is all Qur'an now.<br>Updates: a new version shows as a blue button on the island within minutes, one click puts it in.<br>Lighter: it uses far less of your Mac while it waits.]]></description>
+      <enclosure url="https://github.com/AMZNGM/xispa-releases/releases/download/v1.6/Xispa-1.6.dmg" type="application/octet-stream" sparkle:edSignature="/DsI2pKE1v6vI4+SddgRwQ89LBFX9HbhvohcQhFB/yEbOm2sMf56amL/xBqZQFrUz0utATzFP/TerQYIUZt9Ag==" length="12900845" />
     </item>
   </channel>
 </rss>
