@@ -3,13 +3,13 @@
   <channel>
     <title>Xispa</title>
     <item>
-      <title>Xispa 1.6</title>
-      <pubDate>Tue, 22 Dec 2026 21:47:04 +0000</pubDate>
-      <sparkle:version>15</sparkle:version>
-      <sparkle:shortVersionString>1.6</sparkle:shortVersionString>
+      <title>Xispa 1.7</title>
+      <pubDate>Wed, 30 Dec 2026 09:08:26 +0000</pubDate>
+      <sparkle:version>16</sparkle:version>
+      <sparkle:shortVersionString>1.7</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[Xispa 1.6<br><br>Everything you had stays as you left it.<br><br>New: trackpad corners and edges, keyboard sounds, meetings written down, volume in the corner, a tidy menu bar. Each waits for its switch.<br>Also new: a fuller Home on the island, a right-click menu for your colours, all of Xispa in Arabic, and a trackpad that answers your finger.<br>Moved: the colour picker is ⌥C, and permissions are on each feature's own page.<br>Gone: the notifications corner, closing apps by themselves, and the music stations. The radio is all Qur'an now.<br>Updates: a new version shows as a blue button on the island within minutes, one click puts it in.<br>Lighter: it uses far less of your Mac while it waits.]]></description>
-      <enclosure url="https://github.com/AMZNGM/xispa-releases/releases/download/v1.6/Xispa-1.6.dmg" type="application/octet-stream" sparkle:edSignature="/DsI2pKE1v6vI4+SddgRwQ89LBFX9HbhvohcQhFB/yEbOm2sMf56amL/xBqZQFrUz0utATzFP/TerQYIUZt9Ag==" length="12900845" />
+      <description><![CDATA[Xispa 1.7<br><br>Everything you had stays as you left it.<br><br>New look: Xispa glows now, with one colour everywhere and a new icon.<br>Notes: plain text files in your own folder, as many as you like, and they can stay in step with Apple Notes.<br>Notifications: a page of their own on the island, and you can pull one away in any direction.<br>Touch Bar: it follows the app you are in, shows an open app's windows, and has a timer.<br>Translate: opens in its own sheet, and downloads the languages it needs.<br>NGClock: a second press on Back to work no longer starts a break, and a late pause from your phone no longer takes your hours. Prayers can be counted or taken off, and you can pick which Claude session your break waits for.<br>Fixed: the notch fits at any screen size, two screens turn cleanly, Special opens without a flash, and Arabic sits on the right everywhere.<br>Renew: also cleans browser caches and temporary files, and checks nothing is open first.]]></description>
+      <enclosure url="https://github.com/AMZNGM/xispa-releases/releases/download/v1.7/Xispa-1.7.dmg" type="application/octet-stream" sparkle:edSignature="41YY2VYiIpAQVyhl0JI/3mYe0274wdmukmImHybNRNZBksl2O0RbZWluLposxEg4zPENKCCbKa3UQEBoTwNMBw==" length="13598198" />
     </item>
   </channel>
 </rss>
